@@ -1,0 +1,5 @@
+theme: jekyll-theme-cayman
+title: "Pain-Driven Research — Claude Code skill for competitor GAP analysis"
+description: "Claude Code skill that turns a niche keyword into a competitor GAP analysis backed by verbatim customer reviews, plus a landing page structure where every section closes a named buyer pain. Firecrawl scraping, 8-criteria scoring, client-facing HTML report."
+plugins:
+  - jekyll-seo-tag
